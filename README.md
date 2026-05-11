@@ -81,7 +81,7 @@ Each plant can have information such as:
 - season
 
 Example:
-```text
+```java
 Fruit_Plant plant1 = new Fruit_Plant(
     "Mango",
     "Mangifera indica",
@@ -103,7 +103,7 @@ The application includes different nursery devices, such as:
 These devices are added to rooms to represent basic nursery automation.
 
 Example:
-```text
+```java
 Sprinkler device1 = new Sprinkler("S001", false, 30, 5);
 Sun_Light_Controller device3 = new Sun_Light_Controller("L001", false, 30);
 Temperature_Controller device4 = new Temperature_Controller("T001", false, 25);
@@ -114,7 +114,7 @@ Temperature_Controller device4 = new Temperature_Controller("T001", false, 25);
 Plants and devices can be added to specific rooms.
 
 Example:
-```text
+```java
 room1.addPlant(plant1);
 room1.addDevice(device3);
 room1.addDevice(device4);
@@ -132,7 +132,7 @@ The application prints information about:
 - a specific plant
 
 Example:
-```text
+```java
 roomList.displayInfo();
 room1.displayInfo();
 plant1.displayInfo();
@@ -157,7 +157,7 @@ Different classes are created for rooms, plants, devices, and room lists.
 Objects are then created from these classes.
 
 Example:
-```text
+```java
 Room room1 = new Room("Tropical Paradise", 60, 22, "Medium");
 ```
 
